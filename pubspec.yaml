@@ -1,0 +1,41 @@
+name: the_glade
+description: "The Glade Flutter app powered by Flame."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flame: ^1.38.2
+  http: 1.6.0
+  flutter_dotenv: 5.1.0
+  flutter_secure_storage: 9.2.2
+  flutter_timezone: ^4.1.1
+  gpt_markdown: 1.1.4
+  url_launcher: 6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
+    - assets/glade/backgrounds/
+    - assets/glade/sprites/
+    - assets/glade/icons/
+    - assets/expressions/
+  fonts:
+    - family: GladeSerif
+      fonts:
+        - asset: assets/fonts/GladeSerif.ttf
+    - family: GladeSans
+      fonts:
+        - asset: assets/fonts/GladeSans.ttf
+        - asset: assets/fonts/GladeSans-Semibold.ttf
+          weight: 600
